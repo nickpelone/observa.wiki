@@ -1,4 +1,4 @@
-This is a *DRAFT* of the Observa plugin specification for 0.x releases.
+<h3>This is a *DRAFT* of the Observa plugin specification for 0.x releases.</h3>
 
 A plugin consists of a folder containing a JSON file, and then any additional resources needed.
 
@@ -8,16 +8,16 @@ This would be a correct folder for a plugin named 'example'.
 
 Inside ````observa_plugin_example```` we would have the following:
 
-    ````example.json````
+    example.json
 
 We could include extra files if we needed them, like a shell script, or another Node.js executable script.
 
-Here's the contents of example.json
+Here's the contents of ````example.json````:
 
 ````{
-      "plugin": "example",
-      "name": "Example Plugin",
-      "action": "wget -o"
+"plugin": "example",
+"name": "Example Plugin",
+"action": "wget -o"
 }````
 
 <b>Plugin</b> is the single word plugin name used by the program.
@@ -28,7 +28,7 @@ Here's the contents of example.json
 
 ````wget -o /tmp/observa/1.mp4 http://example.com/video.mp4````
 
-UP FOR CONSIDERATION:
+<h2>UP FOR CONSIDERATION:</h2>
 
 1. Utilize a token replacement system to allow more flexibility with the action line.
 
